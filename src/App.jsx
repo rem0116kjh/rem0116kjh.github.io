@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUpRight, ChevronUp, Plus, Moon, Sun, Menu, X, Copy } fr
 import MacTerminal from './MacTerminal.jsx'
 import ProjectShowcase from './ProjectShowcase.jsx'
 import CompanyExperience from './CompanyExperience.jsx'
+import MediaAppearance from './MediaAppearance.jsx'
 import './Portfolio.css'
 import translations from './translations.js'
 import astronaut from './assets/rem-world/astronaut.svg'
@@ -181,6 +182,7 @@ export default function App() {
               <a className="text-link" href={profile.github} target="_blank" rel="noreferrer">{en ? 'Find me on GitHub' : 'GITHUB에서 만나기'}<ArrowUpRight size={18} aria-hidden="true" /></a>
             </div>
           </div>
+          <MediaAppearance appearance={t.mediaAppearance} newTabLabel={labels.newTab} />
           <div className="terminal-intro"><p>ANOTHER WAY TO SAY HELLO.</p><span>{en ? 'Type help and explore.' : 'help를 입력해 나를 더 알아보세요.'}</span></div>
           <MacTerminal profile={profile} skillCategories={skillCategories} language={language} />
         </div></section>

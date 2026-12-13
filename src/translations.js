@@ -17,6 +17,14 @@ const translations = {
       goalLabel: '목표', goal: '소프트웨어 엔지니어 / AI 엔지니어 / 정보보안 전문가',
       githubLabel: 'GitHub', emailLabel: '이메일',
     },
+    mediaAppearance: {
+      label: '방송 출연', date: '2026.12.12',
+      title: 'YTN 「더 프롬프트 플러스+」 출연',
+      episodeTitle: 'AI가 바꾸고 있는 일터… 당신의 일자리는 안녕하십니까?',
+      description: 'AI가 바꾸는 일터와 청년들의 미래를 다룬 YTN 특별기획 「더 프롬프트 플러스+」 3부에 출연했습니다.',
+      imageAlt: 'YTN 「더 프롬프트 플러스+」에 출연한 김진형의 방송 장면',
+      imageCredit: '방송 화면 · YTN', cta: 'YTN에서 방송 보기',
+    },
     sections: {
       projects: '프로젝트', projectsDescription: '생활 속 불편을 해결하는 앱부터 웹 보안과 AI 실험까지, 직접 만들고 참여한 작업입니다.', showcaseTitle: '직접 만들고, 함께 만든 것들', githubMore: 'GitHub에서 더 보기',
       stack: '기술 스택', experience: '실무 경험', awards: '대회 · 자격', activities: '활동', blog: '배우고 기록하기',
@@ -114,6 +122,14 @@ const translations = {
       teamLabel: 'Team', team: 'Hwalbin',
       goalLabel: 'Goal', goal: 'Software Engineer / AI Engineer / Information Security Specialist',
       githubLabel: 'GitHub', emailLabel: 'Email',
+    },
+    mediaAppearance: {
+      label: 'TV appearance', date: 'Dec 12, 2026',
+      title: 'Featured on YTN’s The Prompt Plus+',
+      episodeTitle: 'AI is changing the workplace… Is your job safe?',
+      description: 'I appeared in Part 3 of YTN’s special documentary The Prompt Plus+, exploring how AI is changing work and the future of young people.',
+      imageAlt: 'Jinhyeong Kim appearing on YTN’s The Prompt Plus+',
+      imageCredit: 'Broadcast still · YTN', cta: 'Watch on YTN',
     },
     sections: {
       projects: 'Projects', projectsDescription: 'A selection of things I have built or contributed to—from apps that solve everyday problems to web security and AI experiments.', showcaseTitle: 'Things I have built and contributed to', githubMore: 'More on GitHub',
