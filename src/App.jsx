@@ -1,6 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
 import { ArrowDown, ArrowUpRight, ChevronUp, Plus, Moon, Sun, Menu, X, Copy } from 'lucide-react'
-import MacTerminal from './MacTerminal.jsx'
 import ProjectShowcase from './ProjectShowcase.jsx'
 import CompanyExperience from './CompanyExperience.jsx'
 import MediaAppearance from './MediaAppearance.jsx'
@@ -183,8 +182,6 @@ export default function App() {
             </div>
           </div>
           <MediaAppearance appearance={t.mediaAppearance} newTabLabel={labels.newTab} />
-          <div className="terminal-intro"><p>ANOTHER WAY TO SAY HELLO.</p><span>{en ? 'Type help and explore.' : 'help를 입력해 나를 더 알아보세요.'}</span></div>
-          <MacTerminal profile={profile} skillCategories={skillCategories} language={language} />
         </div></section>
 
         <section id="stack" aria-labelledby="stack-heading" className="portfolio-section stack-section"><div className="portfolio-container">

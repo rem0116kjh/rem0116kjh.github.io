@@ -90,11 +90,6 @@
 .about-facts dt { font-size: 11px; color: var(--portfolio-muted); }
 .about-facts dd { font-size: 13px; font-weight: 600; color: var(--portfolio-ink); }
 .text-link { display: inline-flex; align-items: center; gap: 35px; min-height: 44px; border-bottom: 1px solid var(--portfolio-ink); color: var(--portfolio-ink); font-size: 12px; font-weight: 750; margin-top: 21px; }
-.terminal-intro { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 18px; }
-.terminal-intro p { font: 900 17px var(--display); }
-.terminal-intro span { font-size: 12px; color: var(--portfolio-muted); }
-.about-section .mac-desktop { margin-bottom: 0; }
-.about-section .mac-terminal { height: 332px; border-radius: 12px; border: 1px solid #433a50; box-shadow: 8px 8px 0 var(--portfolio-line); }
 .stack-section { padding-top: 0; }
 .stack-section .section-heading { margin-bottom: 34px; }
 .stack-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 36px; }
@@ -332,9 +327,6 @@
   .about-prose h3 { font-size: 22px; }
   .about-prose { font-size: 15px; }
   .name-tag { margin-top: 22px; font-size: 18px; }
-  .terminal-intro p { font-size: 16px; }
-  .terminal-intro span { font-size: 11px; }
-  .about-section .mac-terminal { height: 410px; }
   .stack-section, .activities-section { padding-top: 0; }
   .stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; }
   .stack-items { gap: 6px; }
